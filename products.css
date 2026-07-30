@@ -1,0 +1,1483 @@
+/* ==========================================
+        AQUALYN PRODUCTS CSS - PART 1
+========================================== */
+
+/* ==========================
+        RESET
+========================== */
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#eef9ff;
+
+color:#222;
+
+overflow-x:hidden;
+
+}
+
+/* ==========================
+        SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#dff6ff;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#00a8e8;
+
+border-radius:20px;
+
+}
+
+/* ==========================
+        LOADER
+========================== */
+
+#loader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:linear-gradient(135deg,#00b4ff,#0077b6);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:99999;
+
+animation:hideLoader .8s forwards;
+
+animation-delay:2.5s;
+
+}
+
+.loader-content{
+
+text-align:center;
+
+color:#fff;
+
+}
+
+.water-drop{
+
+font-size:70px;
+
+animation:bounce 2s infinite;
+
+}
+
+.loading-bar{
+
+width:260px;
+
+height:8px;
+
+margin:25px auto;
+
+background:rgba(255,255,255,.25);
+
+border-radius:30px;
+
+overflow:hidden;
+
+}
+
+.loading-fill{
+
+height:100%;
+
+width:0;
+
+background:#fff;
+
+animation:loading 2.5s linear forwards;
+
+}
+
+/* ==========================
+        HERO
+========================== */
+
+.shop-hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+position:relative;
+
+background:url("../images/shop-bg.jpg") center/cover no-repeat;
+
+overflow:hidden;
+
+}
+
+.overlay{
+
+position:absolute;
+
+inset:0;
+
+background:rgba(0,35,65,.65);
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+max-width:850px;
+
+padding:20px;
+
+color:#fff;
+
+}
+
+.hero-content h1{
+
+font-size:58px;
+
+margin-bottom:20px;
+
+font-weight:800;
+
+}
+
+.hero-content p{
+
+font-size:20px;
+
+line-height:1.8;
+
+margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:10px;
+
+padding:16px 34px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:700;
+
+transition:.35s;
+
+}
+
+.primary-btn{
+
+background:#00a8e8;
+
+color:#fff;
+
+}
+
+.secondary-btn{
+
+background:#fff;
+
+color:#0077b6;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* ==========================
+      SEARCH
+========================== */
+
+.search-section{
+
+padding:40px 6%;
+
+background:#fff;
+
+position:sticky;
+
+top:0;
+
+z-index:100;
+
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.search-box{
+
+display:flex;
+
+align-items:center;
+
+background:#eef9ff;
+
+padding:16px 22px;
+
+border-radius:50px;
+
+max-width:650px;
+
+margin:auto;
+
+}
+
+.search-box i{
+
+color:#00a8e8;
+
+font-size:20px;
+
+margin-right:15px;
+
+}
+
+.search-box input{
+
+width:100%;
+
+border:none;
+
+background:none;
+
+outline:none;
+
+font-size:17px;
+
+}
+
+/* ==========================
+      CATEGORIES
+========================== */
+
+.categories{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+padding:35px 20px;
+
+background:#f8fcff;
+
+}
+
+.category{
+
+padding:12px 24px;
+
+border:none;
+
+border-radius:40px;
+
+background:#fff;
+
+cursor:pointer;
+
+font-weight:700;
+
+transition:.35s;
+
+box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.category:hover,
+
+.category.active{
+
+background:#00a8e8;
+
+color:#fff;
+
+}
+
+/* ==========================
+      MINI CART
+========================== */
+
+.mini-cart{
+
+position:fixed;
+
+top:100px;
+
+right:20px;
+
+width:65px;
+
+height:65px;
+
+border-radius:50%;
+
+background:#00a8e8;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:#fff;
+
+font-size:24px;
+
+cursor:pointer;
+
+box-shadow:0 15px 35px rgba(0,168,232,.35);
+
+z-index:999;
+
+transition:.35s;
+
+animation:cartFloat 4s infinite ease-in-out;
+
+}
+
+.mini-cart:hover{
+
+transform:scale(1.08);
+
+}
+
+#cartCount{
+
+position:absolute;
+
+top:-6px;
+
+right:-6px;
+
+background:#ff1744;
+
+width:26px;
+
+height:26px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:13px;
+
+font-weight:700;
+
+color:#fff;
+
+}
+
+/* ==========================
+      ANIMATIONS
+========================== */
+
+@keyframes loading{
+
+100%{
+
+width:100%;
+
+}
+
+}
+
+@keyframes hideLoader{
+
+100%{
+
+opacity:0;
+
+visibility:hidden;
+
+}
+
+}
+
+@keyframes bounce{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+@keyframes cartFloat{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-6px);
+
+}
+
+}
+/* ==========================================
+        AQUALYN PRODUCTS CSS - PART 2
+========================================== */
+
+/* ==========================
+        PRODUCTS
+========================== */
+
+.products{
+
+padding:90px 6%;
+
+background:#eef9ff;
+
+text-align:center;
+
+}
+
+.products h2{
+
+font-size:42px;
+
+color:#0077b6;
+
+margin-bottom:15px;
+
+}
+
+.products>p{
+
+font-size:18px;
+
+color:#666;
+
+margin-bottom:50px;
+
+}
+
+.product-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:35px;
+
+}
+
+/* ==========================
+        PRODUCT CARD
+========================== */
+
+.product-card{
+
+background:#fff;
+
+border-radius:25px;
+
+padding:25px;
+
+position:relative;
+
+overflow:hidden;
+
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+transition:.4s;
+
+}
+
+.product-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 25px 45px rgba(0,168,232,.20);
+
+}
+
+.product-card::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:5px;
+
+background:#00a8e8;
+
+transition:.4s;
+
+}
+
+.product-card:hover::before{
+
+left:0;
+
+}
+
+.product-card img{
+
+width:100%;
+
+height:230px;
+
+object-fit:contain;
+
+transition:.5s;
+
+cursor:pointer;
+
+}
+
+.product-card:hover img{
+
+transform:scale(1.08);
+
+}
+
+.product-card h3{
+
+margin:20px 0 12px;
+
+font-size:24px;
+
+color:#0077b6;
+
+}
+
+.rating{
+
+color:#FFD700;
+
+font-size:20px;
+
+margin-bottom:15px;
+
+letter-spacing:2px;
+
+}
+
+.price{
+
+font-size:25px;
+
+font-weight:700;
+
+color:#00a8e8;
+
+margin:15px 0;
+
+}
+
+.discount{
+
+color:#ff1744;
+
+font-weight:700;
+
+margin:12px 0;
+
+}
+
+.stock{
+
+color:#16a34a;
+
+font-weight:600;
+
+margin-top:10px;
+
+}
+
+.delivery{
+
+margin:10px 0 20px;
+
+color:#666;
+
+}
+
+/* ==========================
+      PRODUCT BADGES
+========================== */
+
+.product-badge{
+
+position:absolute;
+
+top:18px;
+
+left:18px;
+
+padding:8px 16px;
+
+background:#ff9800;
+
+color:#fff;
+
+border-radius:30px;
+
+font-size:13px;
+
+font-weight:700;
+
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+animation:badgePulse 2.5s infinite;
+
+}
+
+/* ==========================
+      FAVORITE BUTTON
+========================== */
+
+.favorite-btn{
+
+position:absolute;
+
+top:18px;
+
+right:18px;
+
+width:45px;
+
+height:45px;
+
+border:none;
+
+border-radius:50%;
+
+background:#fff;
+
+color:#ff1744;
+
+font-size:18px;
+
+cursor:pointer;
+
+box-shadow:0 8px 20px rgba(0,0,0,.10);
+
+transition:.35s;
+
+}
+
+.favorite-btn:hover{
+
+background:#ff1744;
+
+color:#fff;
+
+transform:rotate(360deg);
+
+}
+
+/* ==========================
+      QUANTITY BOX
+========================== */
+
+.quantity-box{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:12px;
+
+margin:22px 0;
+
+}
+
+.quantity-box button{
+
+width:42px;
+
+height:42px;
+
+border:none;
+
+border-radius:50%;
+
+background:#00a8e8;
+
+color:#fff;
+
+font-size:22px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.quantity-box button:hover{
+
+background:#0077b6;
+
+transform:scale(1.08);
+
+}
+
+.quantity-box input{
+
+width:70px;
+
+height:42px;
+
+text-align:center;
+
+border:2px solid #00a8e8;
+
+border-radius:12px;
+
+font-size:17px;
+
+font-weight:700;
+
+outline:none;
+
+}
+
+/* ==========================
+      PRODUCT BUTTONS
+========================== */
+
+.product-buttons{
+
+display:flex;
+
+gap:12px;
+
+margin-top:20px;
+
+}
+
+.cart-btn,
+
+.buy-btn{
+
+flex:1;
+
+border:none;
+
+padding:14px;
+
+border-radius:12px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.cart-btn{
+
+background:#00a8e8;
+
+color:#fff;
+
+}
+
+.buy-btn{
+
+background:#0077b6;
+
+color:#fff;
+
+}
+
+.cart-btn:hover{
+
+background:#0086ba;
+
+transform:translateY(-3px);
+
+}
+
+.buy-btn:hover{
+
+background:#005f8f;
+
+transform:translateY(-3px);
+
+}
+
+/* ==========================
+      BENEFITS
+========================== */
+
+.benefits{
+
+padding:90px 6%;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+background:#ffffff;
+
+}
+
+.benefit{
+
+background:#eef9ff;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.35s;
+
+}
+
+.benefit:hover{
+
+transform:translateY(-8px);
+
+}
+
+.benefit i{
+
+font-size:48px;
+
+color:#00a8e8;
+
+margin-bottom:18px;
+
+}
+
+.benefit h3{
+
+margin-bottom:12px;
+
+color:#0077b6;
+
+}
+
+/* ==========================
+      ANIMATIONS
+========================== */
+
+@keyframes badgePulse{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+}
+/* ==========================================
+        AQUALYN PRODUCTS CSS - PART 3
+========================================== */
+
+/* ==========================
+        ORDER SUMMARY
+========================== */
+
+.order-summary{
+
+padding:90px 20px;
+
+background:#f8fcff;
+
+text-align:center;
+
+}
+
+.order-summary h2{
+
+font-size:40px;
+
+color:#0077b6;
+
+margin-bottom:35px;
+
+}
+
+.summary-box{
+
+max-width:500px;
+
+margin:auto;
+
+background:#fff;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.summary-row{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:18px 0;
+
+border-bottom:1px solid #ddd;
+
+font-size:18px;
+
+}
+
+.summary-row.total{
+
+font-size:24px;
+
+font-weight:700;
+
+color:#0077b6;
+
+border-bottom:none;
+
+margin-top:10px;
+
+}
+
+.checkout-btn{
+
+width:100%;
+
+margin-top:30px;
+
+padding:18px;
+
+border:none;
+
+border-radius:15px;
+
+background:#00a8e8;
+
+color:#fff;
+
+font-size:18px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.checkout-btn:hover{
+
+background:#0077b6;
+
+transform:translateY(-4px);
+
+}
+
+/* ==========================
+        CONTACT
+========================== */
+
+.contact-preview{
+
+padding:90px 20px;
+
+text-align:center;
+
+background:linear-gradient(135deg,#00a8e8,#0077b6);
+
+color:#fff;
+
+}
+
+.contact-preview h2{
+
+font-size:40px;
+
+margin-bottom:20px;
+
+}
+
+.contact-preview p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-bottom:18px;
+
+}
+
+.contact-info{
+
+margin:30px 0;
+
+font-size:18px;
+
+font-weight:600;
+
+}
+
+.contact-info p{
+
+margin:10px 0;
+
+}
+
+.contact-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+footer{
+
+background:#022b3a;
+
+color:#fff;
+
+padding:60px 20px;
+
+text-align:center;
+
+}
+
+footer h2{
+
+font-size:32px;
+
+margin-bottom:20px;
+
+}
+
+.footer-links{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:20px;
+
+margin:30px 0;
+
+}
+
+.footer-links a{
+
+text-decoration:none;
+
+color:#fff;
+
+transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+color:#00c6ff;
+
+}
+
+.social-icons{
+
+display:flex;
+
+justify-content:center;
+
+gap:18px;
+
+margin:25px 0;
+
+}
+
+.social-icons a{
+
+width:48px;
+
+height:48px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:#00a8e8;
+
+color:#fff;
+
+text-decoration:none;
+
+font-size:20px;
+
+transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+transform:translateY(-5px) rotate(360deg);
+
+background:#00d4ff;
+
+}
+
+/* ==========================
+      SMART NAVIGATION
+========================== */
+
+.nav-btn{
+
+position:fixed;
+
+width:56px;
+
+height:56px;
+
+border:none;
+
+border-radius:50%;
+
+background:rgba(0,168,232,.92);
+
+color:#fff;
+
+font-size:22px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+cursor:pointer;
+
+box-shadow:0 10px 30px rgba(0,168,232,.35);
+
+transition:.35s;
+
+z-index:9999;
+
+overflow:hidden;
+
+}
+
+/* Back Button */
+
+.back-btn{
+
+top:20px;
+
+left:20px;
+
+}
+
+/* Up Button */
+
+.top-btn{
+
+top:20px;
+
+right:20px;
+
+opacity:0;
+
+visibility:hidden;
+
+transform:translateY(-15px);
+
+}
+
+.top-btn.show{
+
+opacity:1;
+
+visibility:visible;
+
+transform:translateY(0);
+
+}
+
+/* Down Button */
+
+.bottom-btn{
+
+bottom:20px;
+
+right:20px;
+
+}
+
+.nav-btn:hover{
+
+background:#0077b6;
+
+transform:scale(1.08);
+
+box-shadow:0 0 25px rgba(0,168,232,.65);
+
+}
+
+/* Ripple */
+
+.ripple{
+
+position:absolute;
+
+width:12px;
+
+height:12px;
+
+background:rgba(255,255,255,.7);
+
+border-radius:50%;
+
+transform:translate(-50%,-50%) scale(0);
+
+animation:ripple .6s linear;
+
+pointer-events:none;
+
+}
+
+@keyframes ripple{
+
+100%{
+
+transform:translate(-50%,-50%) scale(18);
+
+opacity:0;
+
+}
+
+}
+
+/* Floating */
+
+.nav-btn{
+
+animation:floatNav 5s ease-in-out infinite;
+
+}
+
+@keyframes floatNav{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-5px);
+
+}
+
+}
+
+/* ==========================
+      MOBILE RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.hero-content h1{
+
+font-size:38px;
+
+}
+
+.hero-content p{
+
+font-size:17px;
+
+}
+
+.products h2,
+
+.order-summary h2,
+
+.contact-preview h2{
+
+font-size:30px;
+
+}
+
+.product-buttons{
+
+flex-direction:column;
+
+}
+
+.summary-box{
+
+padding:25px;
+
+}
+
+.footer-links{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.social-icons{
+
+flex-wrap:wrap;
+
+}
+
+.nav-btn{
+
+width:48px;
+
+height:48px;
+
+font-size:18px;
+
+}
+
+.back-btn{
+
+top:15px;
+
+left:15px;
+
+}
+
+.top-btn{
+
+top:15px;
+
+right:15px;
+
+}
+
+.bottom-btn{
+
+bottom:15px;
+
+right:15px;
+
+}
+
+}

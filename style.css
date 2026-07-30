@@ -1,0 +1,605 @@
+/* ==========================================
+   AQUALYN PORTAL v1.0
+   Global Stylesheet
+========================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#F8FAFC;
+
+    color:#222;
+
+    overflow-x:hidden;
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+   ROOT COLORS
+========================== */
+
+:root{
+
+    --primary:#0077B6;
+
+    --secondary:#0096C7;
+
+    --aqua:#00B4D8;
+
+    --light:#90E0EF;
+
+    --navy:#023E8A;
+
+    --white:#ffffff;
+
+    --black:#111111;
+
+    --gray:#777777;
+
+    --lightGray:#F8FAFC;
+
+    --success:#2ECC71;
+
+    --warning:#F39C12;
+
+    --danger:#E74C3C;
+
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+/* ==========================
+   IMAGES
+========================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/* ==========================
+   HEADINGS
+========================== */
+
+h1{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+}
+
+h2{
+
+    font-size:2.2rem;
+
+    font-weight:600;
+
+}
+
+h3{
+
+    font-size:1.3rem;
+
+}
+
+/* ==========================
+   PARAGRAPH
+========================== */
+
+p{
+
+    color:#555;
+
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.primary-btn{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.primary-btn:hover{
+
+    background:var(--navy);
+
+    transform:translateY(-4px);
+
+}
+
+.secondary-btn{
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+    background:white;
+
+}
+
+.secondary-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* ==========================
+   GLASS EFFECT
+========================== */
+
+.glass{
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.3);
+
+    border-radius:20px;
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+    position:relative;
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:900px;
+
+}
+
+.hero h1{
+
+    color:var(--navy);
+
+    margin-bottom:15px;
+
+}
+
+.hero h2{
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.company-logo{
+
+    width:140px;
+
+    height:140px;
+
+    object-fit:contain;
+
+    display:block;
+
+    margin:0 auto 20px;
+
+    animation:logoFloat 4s ease-in-out infinite;
+
+    filter:drop-shadow(0 10px 20px rgba(0,168,232,.35));
+
+}
+
+@keyframes logoFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+/* ==========================
+   SECTION
+========================== */
+
+section{
+
+    padding:90px 8%;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    background:var(--navy);
+
+    color:white;
+
+    text-align:center;
+
+    padding:45px 20px;
+
+}
+
+footer p{
+
+    color:#ddd;
+
+    margin-top:10px;
+
+}
+
+/* ==========================
+   FLOATING NAVIGATION
+========================== */
+
+#scrollTop,
+#scrollBottom{
+
+    position:fixed;
+
+    right:20px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+    transition:.4s;
+
+    z-index:999;
+
+}
+
+#scrollTop{
+
+    top:20px;
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+#scrollBottom{
+
+    bottom:20px;
+
+}
+
+#scrollTop:hover,
+#scrollBottom:hover{
+
+    transform:scale(1.12);
+
+}
+
+/* ==========================
+   CUSTOM SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#ddd;
+
+}
+/*==========================================
+    WHY CHOOSE US
+==========================================*/
+
+.why-us{
+    background:#ffffff;
+    text-align:center;
+}
+
+.why-us h2{
+    color:var(--navy);
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+}
+
+.card i{
+    font-size:55px;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+/*==========================================
+    PRODUCTS
+==========================================*/
+
+.products{
+    background:#F4FCFF;
+    text-align:center;
+}
+
+.product-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.product-card{
+    background:white;
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.product-card:hover{
+    transform:translateY(-12px);
+}
+
+.price{
+    font-size:30px;
+    font-weight:700;
+    color:var(--primary);
+    margin:15px 0;
+}
+
+.discount{
+    color:#E53935;
+    font-weight:600;
+}
+
+.buy-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 32px;
+    background:var(--primary);
+    color:white;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.buy-btn:hover{
+    background:var(--navy);
+}
+
+/*==========================================
+    COMPANY STATS
+==========================================*/
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:25px;
+    background:linear-gradient(135deg,#0077B6,#00B4D8);
+    color:white;
+    text-align:center;
+}
+
+.stat-box{
+    padding:35px 20px;
+}
+
+.stat-box h2{
+    font-size:42px;
+    color:white;
+}
+
+.stat-box p{
+    color:white;
+}
+
+/*==========================================
+    FADE ANIMATION
+==========================================*/
+
+.fade-up{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/*==========================================
+    MOBILE
+==========================================*/
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+.hero h2{
+    font-size:1.5rem;
+}
+
+.hero-buttons{
+    flex-direction:column;
+}
+
+.btn{
+    width:100%;
+}
+
+section{
+    padding:70px 25px;
+}
+
+#scrollTop,
+#scrollBottom{
+
+    width:50px;
+    height:50px;
+
+}
+
+}

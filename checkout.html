@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - Aqualyn Springs</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+<div class="checkout-header">
+<h1>Checkout</h1>
+<p>Complete your order</p>
+</div>
+
+<div class="checkout-container">
+
+<div class="form-box">
+<h2>Delivery Details</h2>
+<form id="checkoutForm">
+<div class="input-group">
+<label>Full Name</label>
+<input type="text" id="custName" required placeholder="John Doe">
+</div>
+<div class="input-group">
+<label>Phone Number</label>
+<input type="tel" id="custPhone" required placeholder="0906 340 6728">
+</div>
+<div class="input-group">
+<label>Delivery Address</label>
+<textarea id="custAddress" required rows="3" placeholder="House No, Street, City"></textarea>
+</div>
+<div class="input-group">
+<label>Payment Method</label>
+<select required>
+<option>Pay on Delivery</option>
+<option>Bank Transfer</option>
+</select>
+</div>
+<button type="submit" class="pay-btn">Place Order</button>
+<a href="products.html" class="back-link">← Back to Shop</a>
+</form>
+</div>
+
+<div class="summary-box">
+<h2>Order Summary</h2>
+<div id="checkoutItems">
+<div class="order-row"><span>Items:</span><span id="itemCount">0</span></div>
+<div class="order-row"><span>Subtotal:</span><span id="subTotalCheckout">₦0</span></div>
+<div class="order-row"><span>Discount:</span><span id="discountCheckout">₦0</span></div>
+<div class="order-row total"><span>Total:</span><span id="grandTotalCheckout">₦0</span></div>
+</div>
+</div>
+
+</div>
+
+<script src="js/checkout.js"></script>
+</body>
+</html>

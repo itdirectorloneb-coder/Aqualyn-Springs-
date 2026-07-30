@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Aqualyn Springs</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+  body{background:#f0f8ff;padding:20px}
+  .container{max-width:500px;margin:40px auto;background:white;padding:30px;border-radius:12px;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+  h1{color:#0077b6;text-align:center;margin-bottom:10px}
+  p.sub{text-align:center;color:#666;margin-bottom:25px}
+  input, textarea{width:100%;padding:14px;margin-bottom:15px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+  textarea{height:120px;resize:none}
+  button.main-btn{width:100%;padding:14px;background:#0077b6;color:white;border:none;border-radius:8px;font-size:17px;font-weight:bold;cursor:pointer}
+  button.main-btn:hover{background:#005a8a}
+  .divider{text-align:center;margin:25px 0;color:#999;position:relative}
+  .divider::before,.divider::after{content:"";position:absolute;top:50%;width:35%;height:1px;background:#ddd}
+  .divider::before{left:0} .divider::after{right:0}
+  .social-btns{display:flex;gap:12px}
+  .social-btns a{flex:1;text-align:center;padding:13px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:15px;color:white}
+  .whatsapp{background:#25D366} .whatsapp:hover{background:#1ebc57}
+  .telegram{background:#0088cc} .telegram:hover{background:#0077b3}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Contact Us</h1>
+  <p class="sub">Send us a message</p>
+
+  <form action="https://formsubmit.co/el/niwonu" method="POST">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="New Inquiry from Aqualyn Springs Website">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="Name" placeholder="Full Name" required>
+    <input type="email" name="Email" placeholder="Email Address" required>
+    <input type="text" name="Phone" placeholder="Phone Number">
+    <textarea name="Message" placeholder="Type your message here..." required></textarea>
+    <button type="submit" class="main-btn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+  </form>
+
+  <div class="divider">Or contact us via</div>
+
+  <div class="social-btns">
+    <a class="whatsapp" href="https://wa.me/2349063406728?text=Hello%20Aqualyn%20Springs%2C%20I%20want%20to%20make%20an%20inquiry" target="_blank">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+    <a class="telegram" href="https://t.me/LONEX" target="_blank">
+      <i class="fa-brands fa-telegram"></i> Telegram
+    </a>
+  </div>
+
+</div>
+
+</body>
+</html>
